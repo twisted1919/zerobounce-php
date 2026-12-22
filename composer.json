@@ -1,15 +1,15 @@
 {
     "name": "twisted1919/zerobounce",
-    "version": "2.0.2",
+    "version": "2.0.3",
     "description": "Unofficial PHP client for the ZeroBounce email verification API",
     "homepage": "https://github.com/twisted1919/zerobounce-php",
     "autoload": {
-        "psr-0": {
+        "psr-4": {
             "ZeroBounce\\": "src/"
         }
     },
     "autoload-dev": {
-        "psr-0": {
+        "psr-4": {
             "ZeroBounce\\Test\\": "test/"
         }
     },
